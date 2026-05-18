@@ -1,0 +1,21 @@
+agent:
+  endpoint: ${FOUNDRY_ENDPOINT}
+  deployment: my-qa-agent
+
+evaluator_model:
+  endpoint: ${FOUNDRY_EVALUATOR_ENDPOINT}
+  deployment: gpt-4.1
+  api_version: "2026-04-01-preview"
+
+thresholds:
+  coherence: 0.7
+  groundedness: 0.75
+  safety: 0.95
+  latency_ms: 3000
+
+test_cases:
+  qa:
+    - question: "What is dependency injection?"
+      context: "Dependency injection is a design pattern where objects receive dependencies from external sources rather than creating them internally."
+    - question: "Explain SOLID principles"
+      context: "SOLID is an acronym for five object-oriented design principles: Single Responsibility, Open-Closed, Liskov Substitution, Interface Segregation, and Dependency Inversion."

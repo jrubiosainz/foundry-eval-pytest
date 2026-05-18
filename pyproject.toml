@@ -1,0 +1,9 @@
+[project]
+name = "foundry-eval-pytest"
+version = "0.1.0"
+description = "Agent evaluations as pytest test cases for Microsoft Foundry"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v"
